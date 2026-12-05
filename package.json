@@ -1,0 +1,49 @@
+{
+  "name": "label-geometry",
+  "version": "1.0.0",
+  "description": "Zero-dependency geometry + check-digit helpers for shipping label sheets: 4x6 thermal crop boxes, Avery 5160 and A4 4-up imposition, GTIN check digits and natural SKU sorting.",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "files": ["index.js", "index.d.ts", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "label",
+    "thermal",
+    "4x6",
+    "avery-5160",
+    "fnsku",
+    "barcode",
+    "shipping-label",
+    "pdf",
+    "imposition",
+    "check-digit",
+    "gtin",
+    "ean13",
+    "upca",
+    "itf-14",
+    "picklist"
+  ],
+  "author": "Imran Quraishi",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/snenterprises498-star/label-geometry.git"
+  },
+  "bugs": {
+    "url": "https://github.com/snenterprises498-star/label-geometry/issues"
+  },
+  "homepage": "https://sellerlabels.com",
+  "engines": {
+    "node": ">=18"
+  },
+  "sideEffects": false
+}
